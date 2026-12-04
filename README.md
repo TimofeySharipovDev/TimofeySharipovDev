@@ -1,16 +1,22 @@
-## Hi there 👋
+Привет! Я Java Backend-разработчик 👋
 
-<!--
-**TimofeySharipovDev/TimofeySharipovDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю отказоустойчивые серверные приложения на стеке Java / Spring. Имею опыт командной разработки (интенсив Aston), проектирования REST API, работы с реляционными базами данных и контейнеризации сервисов. Сейчас углубляю знания в области инфраструктуры, CI/CD и DevOps-практик.
 
-Here are some ideas to get you started:
+🛠 Технологический стек
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Языки и фреймворки: Java 17/21, Spring Boot, Spring Security, Spring Data JPA, Hibernate
+• Базы данных и миграции: PostgreSQL, SQL, Liquibase / Flyway, Redis
+• Брокеры сообщений: Apache Kafka, RabbitMQ
+• Инфраструктура и DevOps: Docker, Docker Compose, Linux, Nginx, GitHub Actions / GitLab CI
+• Тестирование и инструменты: JUnit 5, Mockito, Testcontainers, Maven, Gradle, Git, Swagger (OpenAPI)
+
+🚀 Ключевые проекты
+
+• BankTransferProcessingSystem — система обработки банковских переводов и транзакций. 
+• ComProjectAston — командный проект со стажировки/интенсива Aston. (Тех лид).
+• telegram-bot — Telegram-бот на Java для автоматизации задач.
+
+📫 Контакты для связи
+
+• Telegram: @Tim_Shar
+• Email: timofey.sharipov@yandex.ru
